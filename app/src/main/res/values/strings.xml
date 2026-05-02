@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Truth or Dare Party</string>
+    <string name="title_text">Truth or Dare 🎉</string>
+    <string name="btn_truth">TRUTH</string>
+    <string name="btn_dare">DARE</string>
+    <string name="btn_next">NEXT</string>
+</resources>
